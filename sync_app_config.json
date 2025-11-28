@@ -1,0 +1,5 @@
+{
+  "source_folder": "/Volumes/Extended/MacBack-Copy2/Downloads",
+  "target_folder": "/Users/mow/Documents/Downloads_Old",
+  "folder_filters": ".venv, .DS_Store, node_modules, site-packages, .terraform"
+}
